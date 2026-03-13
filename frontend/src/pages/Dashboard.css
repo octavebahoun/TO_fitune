@@ -1,0 +1,132 @@
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.dash-stat {
+  background: var(--bg-2);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dash-stat-label {
+  font-size: 11px;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.dash-stat-value {
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.dash-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.dash-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-2);
+  font-size: 13px;
+  transition: all var(--transition);
+}
+
+.dash-action:hover {
+  border-color: var(--border-light);
+  color: var(--text);
+}
+
+.domain-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.domain-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.domain-bar-label {
+  font-size: 12px;
+  color: var(--text-2);
+  width: 120px;
+  flex-shrink: 0;
+  text-transform: capitalize;
+}
+
+.domain-bar-track {
+  flex: 1;
+  height: 2px;
+  background: var(--border);
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.domain-bar-fill {
+  height: 100%;
+  background: var(--text-3);
+  border-radius: 1px;
+  transition: width 0.4s ease;
+}
+
+.domain-bar-count {
+  font-size: 12px;
+  color: var(--text-3);
+  font-family: var(--mono);
+  width: 32px;
+  text-align: right;
+}
+
+.recent-sessions {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.recent-session {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.recent-session:hover {
+  background: var(--bg-2);
+}
+
+.session-name {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.session-date {
+  font-size: 11px;
+  color: var(--text-3);
+  font-family: var(--mono);
+}

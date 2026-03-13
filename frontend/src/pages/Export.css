@@ -1,0 +1,66 @@
+.export-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+.format-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.format-card {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all var(--transition);
+  background: var(--bg-2);
+}
+
+.format-card:hover {
+  border-color: var(--border-light);
+}
+
+.format-card.selected {
+  border-color: var(--text-3);
+  background: var(--bg-3);
+}
+
+.format-label {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.format-check {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.format-desc {
+  font-size: 11px;
+  color: var(--text-3);
+  line-height: 1.5;
+}
+
+.export-filters {
+  display: flex;
+  flex-direction: column;
+}
+
+.export-info {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.export-info p {
+  font-size: 11px;
+  color: var(--text-3);
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
